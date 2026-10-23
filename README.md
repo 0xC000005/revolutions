@@ -1,6 +1,9 @@
 # Revolution
 ![Repin_17October](https://github.com/social-ai-uoft/revolutions/assets/29427196/3488423c-29a9-4f8a-970b-ac9fd299a92e)
 
+<img width="4000" height="3000" alt="_storage_emulated_0_DCIM_ convert_security_files_1792797128961" src="https://github.com/user-attachments/assets/e4ecd4a9-e210-4ba7-9192-6c0f22a2dca4" />
+
+
 ## Architecture
 ```mermaid
 classDiagram
